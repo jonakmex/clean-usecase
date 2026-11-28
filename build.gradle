@@ -37,7 +37,7 @@ dependencies {
     // not just at runtime. The BOM is `api` too: as `implementation` it only
     // shipped in runtimeElements, and a Gradle consumer without its own BOM
     // got a version-less reactor-core at compile time.
-    api platform('io.projectreactor:reactor-bom:2025.0.8')
+    api platform('io.projectreactor:reactor-bom:2026.0.0')
     api 'io.projectreactor:reactor-core'
 
     testImplementation platform('org.junit:junit-bom:6.1.3')
